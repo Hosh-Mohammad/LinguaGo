@@ -1,0 +1,92 @@
+# Format: @lesson|category|level(b/i/a)|title|grammar or culture note
+# then vocabulary lines: word|meaning|example|example meaning
+@lesson|greetings|b|Hello and goodbye|French uses "tu" with friends and family, and "vous" with strangers or in formal situations.
+bonjour|hello / good morning|Bonjour, comment allez-vous ?|Hello, how are you?
+au revoir|goodbye|Au revoir, à demain !|Goodbye, see you tomorrow!
+merci|thank you|Merci beaucoup pour votre aide.|Thank you very much for your help.
+enchanté|nice to meet you|Enchanté, je m'appelle Marc.|Nice to meet you, my name is Marc.
+@lesson|greetings|i|Introducing yourself|French puts a space before ? and ! in written text.
+je m'appelle|my name is|Je m'appelle Sophie.|My name is Sophie.
+d'où venez-vous ?|where are you from? (formal)|D'où venez-vous ?|Where are you from?
+j'habite à|I live in|J'habite à Lyon.|I live in Lyon.
+ravi de vous rencontrer|delighted to meet you|Ravi de vous rencontrer.|Delighted to meet you.
+@lesson|greetings|a|Polite and formal speech|Formal French often uses the polite "vous" and phrases like "permettez-moi".
+je vous en prie|you're welcome / please go ahead|Je vous en prie, asseyez-vous.|Please, sit down.
+permettez-moi de|allow me to|Permettez-moi de me présenter.|Allow me to introduce myself.
+c'est un plaisir|it's a pleasure|C'est un plaisir de vous voir.|It's a pleasure to see you.
+à votre service|at your service|Je suis à votre service.|I am at your service.
+@lesson|conversation|b|Simple questions and politeness|Always greet shopkeepers with "Bonjour" when you enter a shop in France.
+s'il vous plaît|please|Un café, s'il vous plaît.|A coffee, please.
+oui|yes|Oui, j'ai faim.|Yes, I am hungry.
+je ne comprends pas|I don't understand|Je ne comprends pas, répétez, s'il vous plaît.|I do not understand, please repeat.
+excusez-moi|excuse me|Excusez-moi, où est la gare ?|Excuse me, where is the station?
+@lesson|conversation|i|Daily chat|"Ça va ?" is the most common informal way to ask how someone is.
+ça va ?|how's it going?|Salut, ça va ?|Hi, how's it going?
+j'ai envie de|I feel like|J'ai envie de manger une crêpe.|I feel like eating a crêpe.
+parfois|sometimes|Parfois, je lis le soir.|Sometimes I read in the evening.
+tout de suite|right away|Je viens tout de suite.|I'm coming right away.
+@lesson|conversation|a|Opinions and plans|"Pourvu que" is followed by the subjunctive and expresses a hope.
+à mon avis|in my opinion|À mon avis, c'est une bonne idée.|In my opinion, it's a good idea.
+je suis d'accord|I agree|Je suis d'accord avec toi.|I agree with you.
+cependant|however|C'est cher ; cependant, c'est excellent.|It's expensive; however, it's excellent.
+pourvu que|let's hope that|Pourvu qu'il fasse beau demain !|Let's hope the weather is nice tomorrow!
+@lesson|grammar|b|Être, avoir and negation|Negation wraps the verb: ne + verb + pas. "Le, la, les" mean "the".
+je suis|I am|Je suis étudiant.|I am a student.
+j'ai|I have|J'ai deux frères.|I have two brothers.
+les livres|the books|Les livres sont sur la table.|The books are on the table.
+ne ... pas|not (negation)|Je ne parle pas allemand.|I do not speak German.
+@lesson|grammar|i|Past and near future|The passé composé uses avoir or être plus a past participle. Verbs of movement like "aller" use être.
+j'ai mangé|I ate / I have eaten|Hier, j'ai mangé une pizza.|Yesterday I ate a pizza.
+je suis allé|I went|Je suis allé au marché.|I went to the market.
+j'étais|I was (ongoing past)|Quand j'étais petit, j'étais timide.|When I was little, I was shy.
+je vais|I am going to|Je vais voyager cet été.|I am going to travel this summer.
+@lesson|grammar|a|Subjunctive and conditional|The subjunctive follows "il faut que" and "bien que". "Si + imparfait" is followed by the conditional.
+il faut que|it is necessary that|Il faut que tu partes maintenant.|You must leave now.
+bien que|although|Bien que je sois fatigué, je travaille.|Although I am tired, I am working.
+si j'avais|if I had|Si j'avais du temps, je voyagerais.|If I had time, I would travel.
+après avoir|after having|Après avoir mangé, nous sommes sortis.|After eating, we went out.
+@lesson|travel|b|At the airport and hotel|In French, nouns are masculine (le) or feminine (la); learn each noun with its article.
+l'aéroport|the airport|L'aéroport est loin d'ici.|The airport is far from here.
+la gare|the train station|La gare est près de l'hôtel.|The station is near the hotel.
+l'hôtel|the hotel|J'ai réservé une chambre à l'hôtel.|I booked a room at the hotel.
+le billet|the ticket|Je voudrais un billet pour Paris.|I would like a ticket to Paris.
+@lesson|travel|i|Asking for directions|Use the imperative with "vous": tournez (turn), allez (go).
+à droite|to the right|Tournez à droite au feu.|Turn right at the light.
+à gauche|to the left|La banque est à gauche.|The bank is on the left.
+tout droit|straight ahead|Allez tout droit.|Go straight ahead.
+le carrefour|the intersection|Tournez au prochain carrefour.|Turn at the next intersection.
+@lesson|travel|a|Travel problems and plans|"Je voudrais" (I would like) is a polite way to ask for something.
+le retard|the delay|Le train a du retard.|The train is delayed.
+la douane|customs|Nous passons la douane.|We are going through customs.
+les bagages|the luggage|Mes bagages sont lourds.|My luggage is heavy.
+louer une voiture|to rent a car|Je voudrais louer une voiture.|I would like to rent a car.
+@lesson|food|b|Food and drink basics|"Du, de la, des" mean "some": du pain, de la soupe, des pommes.
+l'eau|the water|Je voudrais de l'eau.|I would like some water.
+le pain|the bread|Le pain est frais.|The bread is fresh.
+la pomme|the apple|Je mange une pomme.|I am eating an apple.
+le lait|the milk|Elle boit du lait.|She drinks milk.
+@lesson|food|i|Restaurants and shopping|"La carte" is the menu; "le menu" is a fixed-price set meal.
+l'addition|the bill|L'addition, s'il vous plaît.|The bill, please.
+la carte|the menu|Puis-je voir la carte ?|May I see the menu?
+bon marché|cheap|Ce marché est bon marché.|This market is cheap.
+la taille|size|Quelle taille faites-vous ?|What size are you?
+@lesson|food|a|Dietary needs and bargaining|In France a service charge is normally included in restaurant prices.
+être allergique à|to be allergic to|Je suis allergique aux noix.|I am allergic to nuts.
+sans gluten|gluten-free|Avez-vous des plats sans gluten ?|Do you have gluten-free dishes?
+le pourboire|the tip|Le pourboire est-il inclus ?|Is the tip included?
+marchander|to haggle|On peut marchander au marché aux puces.|You can haggle at the flea market.
+@lesson|work|b|School and work words|Many professions have a masculine and a feminine form: un étudiant / une étudiante.
+l'étudiant|the student|L'étudiant lit un livre.|The student reads a book.
+le professeur|the teacher|Le professeur explique la leçon.|The teacher explains the lesson.
+l'école|the school|L'école ouvre à huit heures.|The school opens at eight.
+le travail|work / job|Mon travail est intéressant.|My job is interesting.
+@lesson|work|i|Meetings and study|Say the time with "à ... heures": à trois heures.
+la réunion|the meeting|J'ai une réunion à trois heures.|I have a meeting at three o'clock.
+l'emploi du temps|the schedule|Voici mon emploi du temps.|Here is my schedule.
+les devoirs|the homework|J'ai beaucoup de devoirs.|I have a lot of homework.
+l'examen|the exam|L'examen est vendredi.|The exam is on Friday.
+@lesson|work|a|Careers and job hunting|"Le CV" is short for "curriculum vitae" and is the French word for résumé.
+l'entretien d'embauche|the job interview|J'ai un entretien d'embauche demain.|I have a job interview tomorrow.
+le CV|the résumé|J'ai envoyé mon CV hier.|I sent my résumé yesterday.
+la date limite|the deadline|La date limite est lundi.|The deadline is Monday.
+être promu|to be promoted|J'espère être promu l'année prochaine.|I hope to be promoted next year.

@@ -1,0 +1,92 @@
+# Format: @lesson|category|level(b/i/a)|title|grammar or culture note
+# then vocabulary lines: word|meaning|example|example meaning
+@lesson|greetings|b|Hello and goodbye|All nouns in German are written with a capital letter.
+Hallo|hello|Hallo, wie geht's?|Hello, how are you?
+Auf Wiedersehen|goodbye|Auf Wiedersehen, bis morgen!|Goodbye, see you tomorrow!
+Guten Morgen|good morning|Guten Morgen, Frau Schmidt.|Good morning, Mrs. Schmidt.
+Freut mich|nice to meet you|Freut mich, ich heiße Anna.|Nice to meet you, my name is Anna.
+@lesson|greetings|i|Introducing yourself|The verb stays in second position in a normal German statement.
+Ich heiße|my name is|Ich heiße Jonas.|My name is Jonas.
+Woher kommst du?|where are you from?|Woher kommst du?|Where are you from?
+Ich wohne in|I live in|Ich wohne in Berlin.|I live in Berlin.
+Schön, dich kennenzulernen|lovely to get to know you|Schön, dich kennenzulernen.|Lovely to get to know you.
+@lesson|greetings|a|Polite and formal speech|Use "Sie" (always capitalized) for formal "you" and "du" for friends, family and children.
+Sie|you (formal)|Wie geht es Ihnen?|How are you? (formal)
+Entschuldigung|excuse me / sorry|Entschuldigung, wo ist der Bahnhof?|Excuse me, where is the station?
+Darf ich vorstellen|may I introduce|Darf ich vorstellen: das ist Herr Meyer.|May I introduce: this is Mr. Meyer.
+Gern geschehen|you're welcome|Vielen Dank! Gern geschehen.|Thank you very much! You're welcome.
+@lesson|conversation|b|Simple questions and politeness|Question words (wer, was, wo, wie) start the question and the verb comes second.
+Bitte|please / you're welcome|Einen Kaffee, bitte.|A coffee, please.
+Danke|thank you|Danke für deine Hilfe.|Thank you for your help.
+Was kostet das?|how much does that cost?|Was kostet das Buch?|How much does the book cost?
+Ich verstehe nicht|I don't understand|Ich verstehe nicht, bitte wiederholen Sie.|I don't understand, please repeat.
+@lesson|conversation|i|Daily chat|"Wie geht's?" is the casual short form of "Wie geht es dir?".
+Wie geht's?|how's it going?|Hallo Tom, wie geht's?|Hi Tom, how's it going?
+Ich habe Lust auf|I feel like having|Ich habe Lust auf Kuchen.|I feel like having cake.
+manchmal|sometimes|Manchmal lese ich abends.|Sometimes I read in the evening.
+sofort|right away|Ich komme sofort.|I'm coming right away.
+@lesson|conversation|a|Opinions and plans|After "dass" the verb goes to the end of the clause.
+ich glaube, dass|I think that|Ich glaube, dass es morgen regnet.|I think that it will rain tomorrow.
+ich stimme zu|I agree|Ich stimme dir zu.|I agree with you.
+trotzdem|nevertheless|Es ist teuer, trotzdem kaufe ich es.|It is expensive, nevertheless I'm buying it.
+hoffentlich|hopefully|Hoffentlich hast du eine gute Reise.|I hope you have a good trip.
+@lesson|grammar|b|Sein, haben and articles|German has three genders: der (masculine), die (feminine), das (neuter).
+ich bin|I am|Ich bin Student.|I am a student.
+ich habe|I have|Ich habe zwei Brüder.|I have two brothers.
+das Buch|the book (neuter)|Das Buch liegt auf dem Tisch.|The book is on the table.
+nicht|not|Ich spreche nicht Französisch.|I do not speak French.
+@lesson|grammar|i|Past tense|The Perfekt uses haben or sein plus a past participle at the end of the sentence.
+ich habe gegessen|I ate / I have eaten|Gestern habe ich Pizza gegessen.|Yesterday I ate pizza.
+ich bin gegangen|I went|Ich bin zum Markt gegangen.|I went to the market.
+ich war|I was|Ich war gestern müde.|I was tired yesterday.
+ich hatte|I had|Ich hatte einen Hund.|I had a dog.
+@lesson|grammar|a|Cases and subordinate clauses|German has four cases: nominative, accusative, dative and genitive. They change the articles.
+weil|because|Ich lerne Deutsch, weil ich in Berlin arbeite.|I am learning German because I work in Berlin.
+obwohl|although|Obwohl ich müde bin, arbeite ich.|Although I am tired, I am working.
+wenn ich Zeit hätte|if I had time|Wenn ich Zeit hätte, würde ich reisen.|If I had time, I would travel.
+damit|so that|Ich spare Geld, damit ich reisen kann.|I am saving money so that I can travel.
+@lesson|travel|b|At the airport and hotel|Always learn a noun together with its article: der Flughafen, die Station, das Hotel.
+der Flughafen|the airport|Der Flughafen ist weit weg.|The airport is far away.
+der Bahnhof|the train station|Der Bahnhof ist neben dem Hotel.|The station is next to the hotel.
+das Hotel|the hotel|Ich habe ein Zimmer im Hotel gebucht.|I booked a room at the hotel.
+die Fahrkarte|the ticket|Ich brauche eine Fahrkarte nach Berlin.|I need a ticket to Berlin.
+@lesson|travel|i|Asking for directions|Directions often use "nach" (to a place) and "an ... vorbei" (past).
+rechts|to the right|Biegen Sie rechts ab.|Turn right.
+links|to the left|Die Bank ist links.|The bank is on the left.
+geradeaus|straight ahead|Gehen Sie geradeaus.|Go straight ahead.
+die Kreuzung|the intersection|An der Kreuzung gehen Sie links.|At the intersection go left.
+@lesson|travel|a|Travel problems and plans|German travel words are often long compounds: Verspätung, Gepäck, Zoll.
+die Verspätung|the delay|Der Zug hat Verspätung.|The train is delayed.
+der Zoll|customs|Wir gehen durch den Zoll.|We are going through customs.
+das Gepäck|the luggage|Mein Gepäck ist schwer.|My luggage is heavy.
+ein Auto mieten|to rent a car|Ich möchte ein Auto mieten.|I would like to rent a car.
+@lesson|food|b|Food and drink basics|Use "Ich möchte ..." (I would like) to order politely.
+das Wasser|the water|Ich möchte ein Glas Wasser.|I would like a glass of water.
+das Brot|the bread|Das Brot ist frisch.|The bread is fresh.
+der Apfel|the apple|Ich esse einen Apfel.|I am eating an apple.
+die Milch|the milk|Sie trinkt Milch.|She drinks milk.
+@lesson|food|i|Restaurants and shopping|In Germany you say "Zahlen, bitte" to ask for the bill, and you usually pay at the table.
+die Rechnung|the bill|Die Rechnung, bitte.|The bill, please.
+die Speisekarte|the menu|Kann ich die Speisekarte sehen?|Can I see the menu?
+billig|cheap|Dieser Markt ist billig.|This market is cheap.
+die Größe|the size|Welche Größe haben Sie?|What size do you have?
+@lesson|food|a|Dietary needs and shopping|German compound nouns join words: das Trinkgeld = drink + money.
+allergisch gegen|allergic to|Ich bin allergisch gegen Nüsse.|I am allergic to nuts.
+glutenfrei|gluten-free|Haben Sie glutenfreie Gerichte?|Do you have gluten-free dishes?
+das Trinkgeld|the tip|Ist das Trinkgeld inbegriffen?|Is the tip included?
+handeln|to haggle|Auf dem Flohmarkt kann man handeln.|At the flea market you can haggle.
+@lesson|work|b|School and work words|Many professions add -in for the feminine: der Lehrer / die Lehrerin.
+der Student|the student|Der Student liest ein Buch.|The student reads a book.
+der Lehrer|the teacher|Der Lehrer erklärt die Lektion.|The teacher explains the lesson.
+die Schule|the school|Die Schule beginnt um acht Uhr.|The school starts at eight o'clock.
+die Arbeit|the work / job|Meine Arbeit ist interessant.|My work is interesting.
+@lesson|work|i|Meetings and study|Say times with "um": um drei Uhr (at three o'clock).
+die Besprechung|the meeting|Ich habe um drei Uhr eine Besprechung.|I have a meeting at three o'clock.
+der Stundenplan|the timetable|Hier ist mein Stundenplan.|Here is my timetable.
+die Hausaufgaben|the homework|Ich habe viele Hausaufgaben.|I have a lot of homework.
+die Prüfung|the exam|Die Prüfung ist am Freitag.|The exam is on Friday.
+@lesson|work|a|Careers and job hunting|German résumés are called "Lebenslauf" (course of life) and often come with a cover letter.
+das Vorstellungsgespräch|the job interview|Morgen habe ich ein Vorstellungsgespräch.|Tomorrow I have a job interview.
+der Lebenslauf|the résumé|Ich habe meinen Lebenslauf geschickt.|I sent my résumé.
+die Frist|the deadline|Die Frist endet am Montag.|The deadline ends on Monday.
+befördert werden|to be promoted|Ich hoffe, nächstes Jahr befördert zu werden.|I hope to be promoted next year.

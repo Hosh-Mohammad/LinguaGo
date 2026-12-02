@@ -1,0 +1,92 @@
+# Format: @lesson|category|level(b/i/a)|title|grammar or culture note
+# then vocabulary lines: word|meaning|example|example meaning
+@lesson|greetings|b|Hello and goodbye|Spanish questions start with an upside-down mark (¿) and end with a normal one (?).
+hola|hello|Hola, ¿cómo estás?|Hello, how are you?
+adiós|goodbye|Adiós, hasta mañana.|Goodbye, see you tomorrow.
+buenos días|good morning|Buenos días, señora López.|Good morning, Mrs. López.
+mucho gusto|nice to meet you|Mucho gusto, me llamo Ana.|Nice to meet you, my name is Ana.
+@lesson|greetings|i|Introducing yourself|The verb "ser" is used for identity and origin: soy, eres, es.
+me llamo|my name is|Me llamo Carlos y soy de México.|My name is Carlos and I am from Mexico.
+¿de dónde eres?|where are you from?|¿De dónde eres tú?|Where are you from?
+vivir|to live|Vivo en una ciudad grande.|I live in a big city.
+encantado|pleased to meet you (said by a man)|Encantado de conocerte.|Pleased to meet you.
+@lesson|greetings|a|Polite and formal speech|Use "usted" with strangers, older people and in business; use "tú" with friends and family.
+usted|you (formal)|¿Cómo está usted?|How are you? (formal)
+con permiso|excuse me (to pass by)|Con permiso, necesito pasar.|Excuse me, I need to get through.
+le presento a|let me introduce you to|Le presento a mi jefe.|Let me introduce you to my boss.
+a sus órdenes|at your service|Estoy a sus órdenes para lo que necesite.|I am at your service for whatever you need.
+@lesson|conversation|b|Simple questions and politeness|Say "por favor" and "gracias" often; they are very important in Spanish-speaking cultures.
+¿qué?|what?|¿Qué es esto?|What is this?
+¿cuánto cuesta?|how much does it cost?|¿Cuánto cuesta el libro?|How much does the book cost?
+por favor|please|Un café, por favor.|A coffee, please.
+gracias|thank you|Muchas gracias por tu ayuda.|Thank you very much for your help.
+@lesson|conversation|i|Daily chat|Many everyday phrases are fixed expressions. Learn them as whole chunks.
+¿qué tal?|how's it going?|¿Qué tal tu fin de semana?|How was your weekend?
+tengo ganas de|I feel like / I want to|Tengo ganas de salir a caminar.|I feel like going out for a walk.
+a veces|sometimes|A veces cocino con mi madre.|Sometimes I cook with my mother.
+en seguida|right away|Voy en seguida.|I'm coming right away.
+@lesson|conversation|a|Opinions and plans|"Ojalá" is always followed by the subjunctive mood.
+creo que|I think that|Creo que va a llover mañana.|I think it is going to rain tomorrow.
+estoy de acuerdo|I agree|Estoy de acuerdo contigo.|I agree with you.
+sin embargo|however|Es caro; sin embargo, vale la pena.|It is expensive; however, it is worth it.
+ojalá|I hope / hopefully|Ojalá que tengas un buen viaje.|I hope you have a good trip.
+@lesson|grammar|b|Ser, estar and articles|"Ser" is for identity and permanent traits; "estar" is for feelings and locations. Nouns are masculine (el) or feminine (la).
+soy|I am (identity)|Soy estudiante.|I am a student.
+estoy|I am (state or place)|Estoy cansado hoy.|I am tired today.
+el libro|the book (masculine)|El libro está en la mesa.|The book is on the table.
+no|no / not|No hablo francés.|I do not speak French.
+@lesson|grammar|i|Past tenses|Use the preterite for finished actions (hablé) and the imperfect for habits and descriptions (tenía).
+hablé|I spoke|Ayer hablé con mi abuela.|Yesterday I spoke with my grandmother.
+comí|I ate|Comí pasta en el almuerzo.|I ate pasta at lunch.
+fui|I went / I was|Fui al mercado temprano.|I went to the market early.
+tenía|I had (ongoing past)|Cuando era niño, tenía un perro.|When I was a child, I had a dog.
+@lesson|grammar|a|The subjunctive mood|The subjunctive is used after wishes, doubts, emotions and "so that" when the subject changes.
+quiero que|I want (you) to|Quiero que vengas a la fiesta.|I want you to come to the party.
+es importante que|it is important that|Es importante que estudies todos los días.|It is important that you study every day.
+para que|so that|Te llamo para que sepas la verdad.|I am calling you so that you know the truth.
+cuando llegues|when you arrive|Llámame cuando llegues.|Call me when you arrive.
+@lesson|travel|b|At the airport and hotel|Many Spanish nouns ending in -o are masculine and nouns ending in -a are feminine.
+el aeropuerto|the airport|El aeropuerto está lejos.|The airport is far away.
+el hotel|the hotel|Reservé una habitación en el hotel.|I booked a room at the hotel.
+la estación|the station|¿Dónde está la estación de tren?|Where is the train station?
+el boleto|the ticket|Necesito comprar un boleto.|I need to buy a ticket.
+@lesson|travel|i|Asking for directions|Commands with "usted" are polite: gire (turn), siga (continue).
+a la derecha|to the right|Gire a la derecha en la esquina.|Turn right at the corner.
+a la izquierda|to the left|El banco está a la izquierda.|The bank is on the left.
+todo recto|straight ahead|Siga todo recto dos cuadras.|Go straight ahead two blocks.
+la esquina|the corner|Nos vemos en la esquina.|See you at the corner.
+@lesson|travel|a|Travel problems and plans|Use "se me perdió" style phrases for accidents: "Se me perdió la maleta."
+el retraso|the delay|Hay un retraso de una hora.|There is a one-hour delay.
+la aduana|customs|Pasamos por la aduana sin problemas.|We went through customs without problems.
+el equipaje|the luggage|Mi equipaje se perdió.|My luggage got lost.
+alquilar un coche|to rent a car|Quiero alquilar un coche por una semana.|I want to rent a car for a week.
+@lesson|food|b|Food and drink basics|Say "Quiero..." (I want) or the politer "Quisiera..." (I would like) when ordering.
+el agua|the water|Quiero un vaso de agua.|I want a glass of water.
+el pan|the bread|El pan está fresco.|The bread is fresh.
+la manzana|the apple|Como una manzana cada día.|I eat an apple every day.
+la leche|the milk|Bebo leche por la mañana.|I drink milk in the morning.
+@lesson|food|i|Restaurants and shopping|In Spain you usually ask for the bill ("la cuenta") at the table; the waiter will not bring it automatically.
+la cuenta|the bill|La cuenta, por favor.|The bill, please.
+el menú|the menu|¿Puedo ver el menú?|Can I see the menu?
+barato|cheap|Este mercado es muy barato.|This market is very cheap.
+la talla|clothing size|¿Qué talla usa?|What size do you wear?
+@lesson|food|a|Dietary needs and bargaining|Adjectives usually come after the noun: platos vegetarianos (vegetarian dishes).
+ser alérgico a|to be allergic to|Soy alérgico a los frutos secos.|I am allergic to nuts.
+sin gluten|gluten-free|¿Tienen platos sin gluten?|Do you have gluten-free dishes?
+la propina|the tip|¿Está incluida la propina?|Is the tip included?
+regatear|to haggle|En el mercado es común regatear.|At the market it is common to haggle.
+@lesson|work|b|School and work words|Professions have masculine and feminine forms: el profesor / la profesora.
+el estudiante|the student|El estudiante lee un libro.|The student reads a book.
+el profesor|the teacher|El profesor explica la lección.|The teacher explains the lesson.
+la escuela|the school|La escuela abre a las ocho.|The school opens at eight.
+el trabajo|the job / work|Mi trabajo es interesante.|My job is interesting.
+@lesson|work|i|Meetings and study|Say the time with "a las": a las tres (at three o'clock).
+la reunión|the meeting|Tengo una reunión a las tres.|I have a meeting at three.
+el horario|the schedule|¿Cuál es tu horario de trabajo?|What is your work schedule?
+la tarea|the homework / task|Tengo mucha tarea hoy.|I have a lot of homework today.
+el examen|the exam|El examen es el viernes.|The exam is on Friday.
+@lesson|work|a|Careers and job hunting|The Spanish "currículum" (or "CV") is the equivalent of a résumé.
+la entrevista de trabajo|the job interview|Mañana tengo una entrevista de trabajo.|Tomorrow I have a job interview.
+el currículum|the résumé|Envié mi currículum ayer.|I sent my résumé yesterday.
+el plazo|the deadline|El plazo termina el lunes.|The deadline ends on Monday.
+ascender|to be promoted|Espero ascender el próximo año.|I hope to be promoted next year.
